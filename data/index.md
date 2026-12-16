@@ -3,11 +3,11 @@ title: TrTr Czech bus stop locations
 ---
 # TrTr Czech bus stop locations
 
-[Download the complete CSV](czech-bus-stops-2026-12-15-e4cccce888d8.csv) · [All published versions](https://github.com/c4t-dr34m/trtr-privacy/tree/main/data)
+[Download the complete CSV](czech-bus-stops-2026-12-16-8a047de5b832.csv) · [All published versions](https://github.com/c4t-dr34m/trtr-privacy/tree/main/data)
 
 The database contains information from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 and is freely available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
-The OpenStreetMap snapshot is from 2026-12-15T13:47:06Z. Timetable names and stop sequences come from
+The OpenStreetMap snapshot is from 2026-12-16T07:55:26Z. Timetable names and stop sequences come from
 [CIS JŘ, Ministerstvo dopravy ČR](https://portal.cisjr.cz/pub/netex/) via [JrUtil](https://data.jr.ggu.cz/).
 
 TrTr matches named bus stops by unique normalized name, averages nearby platform coordinates
@@ -17,4 +17,4 @@ accepted match, even where TrTr prefers a regional provider's coordinates. Posit
 The UTF-8 CSV contains TrTr timetable IDs, stop names, WGS84 coordinates in decimal degrees,
 space-separated OpenStreetMap node IDs, attribution and the licence URL.
 
-SHA-256 `e4cccce888d83e2fe75986a820860a34be3dfcfc927ef478177843e937644de6`
+SHA-256 `8a047de5b832bddf21f887a3118ce2fee0c3009594d53507bbf2ff6450fc8040`
